@@ -1,0 +1,22 @@
+.hidden { display: none; }
+
+#alarmNotification, #missedNotification {
+background: #fffae6;
+border: 1px solid #ffcc00;
+padding: 10px;
+margin: 10px 0;
+border-radius: 5px;
+}
+
+button {
+margin: 5px;
+padding: 5px 10px;
+cursor: pointer;
+}
+
+.btn-red {
+color: white;
+background-color: red;
+border: none;
+border-radius: 4px;
+}

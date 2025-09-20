@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PillCare App</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1>PillCare Reminder</h1>
+
+<!-- Add Reminder -->
+<div>
+<input type="text" id="medicineName" placeholder="Medicine Name">
+<input type="time" id="reminderTime">
+<select id="daySelect">
+<option value="Today">Today</option>
+<option value="Tomorrow">Tomorrow</option>
+</select>
+<button onclick="addReminder()">Add Reminder</button>
+</div>
+
+<!-- Reminders List -->
+<ul id="reminderList"></ul>
+
+<!-- Alarm Notification -->
+<div id="alarmNotification" class="hidden"></div>
+
+<!-- Health Monitor -->
+<button onclick="measureHealth()">Measure Health</button>
+<div id="healthResult"></div>
+
+<!-- Missed Pills -->
+<button onclick="addMissedPill()">Add Missed Pill</button>
+<ul id="missedList"></ul>
+<button onclick="downloadMissedReport()">Download Missed Pills PDF</button>
+<div id="missedNotification" class="hidden"></div>
+
+<!-- Motivation -->
+<button onclick="showMotivation()">Show Motivation</button>
+<div id="motivationText"></div>
+
+<!-- Sharing -->
+<button onclick="shareWhatsApp()">Share on WhatsApp</button>
+<button onclick="shareEmail()">Share via Email</button>
+
+<!-- Sounds -->
+<audio id="beepSound" src="sounds/beep.mp3"></audio>
+<audio id="chimeSound" src="sounds/chime.mp3"></audio>
+<audio id="missedSound" src="sounds/missed.mp3"></audio>
+
+<!-- Libraries & App JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
